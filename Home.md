@@ -1,4 +1,4 @@
 - [계층형 게시판](https://github.com/cincin00/sequencesOrderBoard/wiki/%EA%B3%84%EC%B8%B5%ED%98%95-%EA%B2%8C%EC%8B%9C%ED%8C%90) 
-- [고도화]() 
-- [회원 관리]() 
-- [관리자 페이지]() 
+- [고도화](https://github.com/cincin00/sequencesOrderBoard/wiki/10.-%EA%B3%A0%EB%8F%84%ED%99%94) 
+- [회원 관리](https://github.com/cincin00/sequencesOrderBoard/wiki/09.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5) 
+- [관리자 페이지](https://github.com/cincin00/sequencesOrderBoard/wiki/11.-%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%8E%98%EC%9D%B4%EC%A7%80) 
